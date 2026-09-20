@@ -1,0 +1,71 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "mobile-web",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "mobile",
+        "run",
+        "web"
+      ],
+      "port": 8081
+    },
+    {
+      "name": "mobile-web-preview",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "mobile",
+        "run",
+        "preview:web"
+      ],
+      "port": 4173
+    },
+    {
+      "name": "verify2-web",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "../onepick-verify2/mobile",
+        "run",
+        "web",
+        "--",
+        "--port",
+        "8082"
+      ],
+      "port": 8082
+    },
+    {
+      "name": "verify2-web-preview",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": [
+        "--prefix",
+        "../onepick-verify2/mobile",
+        "serve",
+        "../onepick-verify2/mobile/dist",
+        "--single",
+        "--listen",
+        "tcp://127.0.0.1:8083",
+        "--no-clipboard"
+      ],
+      "port": 8083
+    },
+    {
+      "name": "tokens-web-preview",
+      "runtimeExecutable": "npx",
+      "runtimeArgs": [
+        "--prefix",
+        "mobile",
+        "serve",
+        ".claude/worktrees/design-tokens/mobile/dist-tokens",
+        "--single",
+        "--listen",
+        "tcp://127.0.0.1:4175",
+        "--no-clipboard"
+      ],
+      "port": 4175
+    }
+  ]
+}
